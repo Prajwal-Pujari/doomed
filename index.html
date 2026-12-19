@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DOOM</title>
+  <link id="favicon" rel="icon" type="image/png" href="assets/favicon-green.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-green.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-green">
+  <main class="stage">
+    <!-- Full-Bleed Act 1 Frame-by-Frame Canvas (Dead-Centered Doom in Green or Pure White) -->
+    <canvas id="doomCanvas"></canvas>
+
+    <!-- Top-Left Hand-Sketched Charcoal Countdown Timer (Dec 17, 2027) -->
+    <div class="timer-corner" aria-label="Countdown to December 17, 2027">
+      <canvas id="timerCanvas"></canvas>
+    </div>
+
+    <!-- Top-Right Hand-Sketched Charcoal Controls: Green/White Switch + Audio Speaker (Zero Text) -->
+    <div class="corner-controls">
+      <button id="themeSwitch" class="charcoal-btn switch-btn" type="button" role="switch" aria-checked="false" aria-label="Switch Green or White">
+        <canvas id="switchCanvas"></canvas>
+      </button>
+
+      <button id="audioToggle" class="charcoal-btn speaker-btn" type="button" aria-pressed="false" aria-label="Toggle Music">
+        <canvas id="speakerCanvas"></canvas>
+      </button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
